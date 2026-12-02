@@ -48,6 +48,7 @@ const rootRef = ref<HTMLElement | null>(null)
 const links = [
   { label: '图片工具箱', url: 'https://aithena.github.io/img-tools/#/ico' },
   { label: '文本工具箱', url: 'https://aithena.github.io/str-tools/' },
+  { label: '无限制画布', url: 'https://snap.awall.cc/' },
 ]
 
 async function openGallery() {
